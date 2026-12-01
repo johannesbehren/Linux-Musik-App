@@ -2,7 +2,7 @@
 Vorstellung
 ---
 
-Eine lokale App, mit der man allerlei Musikdateien abspielen, gruppieren, speichern kann. Übersichtliche und einfache Bedienung von Musikdateien und Steuerung.
+Eine lokale App, mit der man allerlei Musikdateien abspielen, gruppieren und speichern kann. Übersichtliche und einfache Bedienung von Musikdateien und Steuerung.
 
 ---
 Design
